@@ -18,10 +18,15 @@ export function OrganizedEventEntry({ event }: { event: OrganizedEvent }) {
       )}
       <div className="flex flex-col flex-1">
         <h3 className="font-serif text-md mb-1 text-zinc-900 dark:text-[#F5EFE6]">{event.title}</h3>
-        <p className="text-sm italic text-zinc-600 dark:text-[#D3CCC0] mb-3">
+        <p className={`text-sm italic text-zinc-600 dark:text-[#D3CCC0] ${event.role || event.attendees ? "mb-1" : "mb-3"}`}>
           {event.venue}
           <span className="not-italic text-zinc-400 dark:text-[#968E80]"> · {event.date}</span>
         </p>
+        {(event.role || event.attendees) && (
+          <p className="text-sm text-zinc-600 dark:text-[#D3CCC0] mb-3">
+            {[event.role, event.attendees && `${event.attendees} attendees`].filter(Boolean).join(" · ")}
+          </p>
+        )}
         <div className="flex flex-row gap-6">
           <a
             href={event.link}
