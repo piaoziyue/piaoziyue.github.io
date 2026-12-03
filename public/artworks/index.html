@@ -187,7 +187,7 @@ section.band > .wrap { padding-block: 80px; }
 .early-item .body { display: grid; gap: 4px; min-width: 0; }
 .early-item .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .early-item .ttl { font-family: var(--f-zh); font-weight: 400; font-size: 17px; color: var(--ink); }
-.early-item .en { font-family: var(--f-display); font-style: italic; font-size: 15px; color: var(--ink-2); }
+.early-item .ttl--en { font-family: var(--f-display); font-size: 18px; }
 .early-item .meta { font-size: 13px; color: var(--ink-2); }
 .early-item .desc { margin: 0; font-size: 13px; color: var(--ink-3); max-width: 44em; }
 .early-item a { justify-self: start; font-family: var(--f-mono); font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: var(--ink-2); border-bottom: 1px solid var(--rule-strong); padding-bottom: 1px; margin-top: 4px; grid-column: 2; }
@@ -576,8 +576,8 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
     var t = I18N[lang];
     document.getElementById('early-list').innerHTML = EARLY.map(function (w) {
       return '<li class="early-item"><span class="yr">' + esc(w.year) + '</span>' +
-        '<div class="body"><div class="head"><span class="ttl" lang="zh-CN">' + esc(w.zh) + '</span>' +
-        (lang === 'zh' ? '' : '<span class="en">' + esc(w.en) + '</span>') + '</div>' +
+        '<div class="body"><div class="head">' +
+        (lang === 'zh' ? '<span class="ttl" lang="zh-CN">' + esc(w.zh) + '</span>' : '<span class="ttl ttl--en">' + esc(w.en) + '</span>') + '</div>' +
         '<span class="meta">' + esc(w.type[lang]) + ' · ' + esc(w.role[lang]) + (w.noLang ? '' : ' · ' + esc(t.in_chinese)) + '</span>' +
         '<p class="desc">' + esc(w.desc[lang]) + '</p></div>' +
         '<a href="' + esc(w.url) + '" target="_blank" rel="noopener noreferrer">' + esc(t.watch_bili) + ' ↗</a></li>';
