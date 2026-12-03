@@ -30,6 +30,8 @@ export function PortfolioEntry({ portfolio }: { portfolio: Portfolio }) {
           {portfolio.projectUrl ? (
             <a
               href={portfolio.projectUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 hover:text-zinc-600 dark:hover:text-[#EDE6D8] transition-colors duration-300"
             >
               {portfolio.title}
@@ -60,6 +62,8 @@ export function PortfolioEntry({ portfolio }: { portfolio: Portfolio }) {
           {portfolio.projectUrl && (
             <a
               href={portfolio.projectUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 text-xs text-zinc-500 dark:text-[#A8A092] hover:text-zinc-900 dark:hover:text-[#F5EFE6] transition-colors duration-300"
             >
               <ArrowUpRight
