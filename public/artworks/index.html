@@ -173,6 +173,7 @@ section.band > .wrap { padding-block: 80px; }
 .work-meta dd a { text-decoration: none; border-bottom: 1px solid var(--rule-strong); }
 .work-meta .dd-credit { display: block; margin-top: 4px; font-size: 12.5px; line-height: 1.55; color: var(--ink-3); }
 .work-meta .dd-links { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 6px; font-size: 12.5px; }
+.work-meta dd.num { font-variant-numeric: tabular-nums; }
 .work-meta dd a:hover { border-color: var(--seal); color: var(--seal); }
 .archive-note { margin-top: 56px; display: flex; align-items: center; gap: 12px; }
 .archive-note::before { content: ""; width: 32px; height: 1px; background: var(--rule-strong); }
@@ -376,6 +377,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
     // [conspire-i]
     {
       no: '02',
+      duration: '3:10',
       year: '2026',
       title: { en: 'Conspire I', fr: 'Conspire I', zh: 'Conspire I' },
       seal: '身',
@@ -405,6 +407,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
     // [/conspire-i]
     {
       no: '01',
+      duration: '6:00',
       year: '2020',
       title: { en: 'Dao', fr: 'Dao', zh: '道' },
       seal: '道',
@@ -466,7 +469,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
       sound_off: 'Sound off', sound_on: 'Sound on',
       works_title: 'Works', works_sub: 'Performances, installations and instruments. The archive grows as new works are made.',
       archive_note: 'More works in preparation', works_soon: 'More works coming in 2026.', early_title: 'Earlier works', watch_bili: 'Watch on Bilibili', in_chinese: 'In Chinese', watch: 'Watch on YouTube', play: 'Play',
-      m_year: 'Year', m_ensemble: 'Ensemble', m_medium: 'Medium', m_device: 'Device', m_video: 'Video',
+      m_year: 'Year', m_duration: 'Duration', m_ensemble: 'Ensemble', m_medium: 'Medium', m_device: 'Device', m_video: 'Video',
       practice_title: 'Inspiration', practice_sub: 'Five threads run through the work.',
       about_title: 'About', about_p1: 'I make audio-visual and interactive works with wearables and the moving body, drawing on Daoist thought, folk song, ritual and Chinese medicine.',
       about_p2: 'This is my research-creation practice alongside my doctoral work at McGill University. It is non-commercial: the works are made for research, exhibition and performance.', f_artist: 'Artist', foot_copy: '© 2026 Ziyue Piao · Non-commercial',
@@ -485,7 +488,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
       sound_off: 'Son coupé', sound_on: 'Son activé',
       works_title: 'Œuvres', works_sub: 'Performances, installations et instruments. L’archive s’enrichit au fil des créations.',
       archive_note: 'D’autres œuvres en préparation', works_soon: 'D’autres œuvres à venir en 2026.', early_title: 'Œuvres antérieures', watch_bili: 'Voir sur Bilibili', in_chinese: 'En chinois', watch: 'Voir sur YouTube', play: 'Lire',
-      m_year: 'Année', m_ensemble: 'Ensemble', m_medium: 'Médium', m_device: 'Dispositif', m_video: 'Vidéo',
+      m_year: 'Année', m_duration: 'Durée', m_ensemble: 'Ensemble', m_medium: 'Médium', m_device: 'Dispositif', m_video: 'Vidéo',
       practice_title: 'Inspirations', practice_sub: 'Cinq fils traversent le travail.',
       about_title: 'À propos', about_p1: 'Je crée des œuvres audiovisuelles et interactives avec des capteurs portés et le corps en mouvement, nourries de pensée taoïste, de chant populaire, de rituel et de médecine chinoise.',
       about_p2: 'C’est ma pratique de recherche-création, menée parallèlement à mon doctorat à l’Université McGill. Elle est non commerciale : les œuvres sont créées pour la recherche, l’exposition et la performance.', f_artist: 'Artiste', foot_copy: '© 2026 Ziyue Piao · Non commercial',
@@ -504,7 +507,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
       sound_off: '声音 · 关', sound_on: '声音 · 开',
       works_title: '作品', works_sub: '演出、装置与乐器。作品档案随创作持续更新。',
       archive_note: '更多作品筹备中', works_soon: '更多作品将于 2026 年推出。', early_title: '早期作品', watch_bili: '在 Bilibili 观看', in_chinese: '中文', watch: '在 YouTube 观看', play: '播放',
-      m_year: '年份', m_ensemble: '编制', m_medium: '媒介', m_device: '设备', m_video: '影像',
+      m_year: '年份', m_duration: '时长', m_ensemble: '编制', m_medium: '媒介', m_device: '设备', m_video: '影像',
       practice_title: '灵感', practice_sub: '作品贯穿五条线索。',
       about_title: '关于', about_p1: '我以可穿戴设备与身体为媒介创作视听互动作品，取法道家思想、民歌、宗教仪式与中医。',
       about_p2: '这是我在麦吉尔大学攻读博士期间进行的研究创作实践，属非商业性质：作品用于研究、展览与演出。', f_artist: '艺术家', foot_copy: '© 2026 Ziyue Piao · 非商业',
@@ -533,6 +536,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
           (m.credit ? '<span class="dd-credit">' + esc(m.credit[lang]) + '</span>' : '') +
           (links ? '<span class="dd-links">' + links + '</span>' : '') + '</dd>';
       }).join('');
+      if (w.duration) meta = '<dt class="mono">' + esc(t.m_duration) + '</dt><dd class="num">' + esc(w.duration) + '</dd>' + meta;
       if (w.year) meta = '<dt class="mono">' + esc(t.m_year) + '</dt><dd>' + esc(w.year) + '</dd>' + meta;
       if (w.video) meta += '<dt class="mono">' + esc(t.m_video) + '</dt><dd><a href="' + esc(w.video) + '" target="_blank" rel="noopener noreferrer">' + esc(t.watch) + ' ↗</a></dd>';
       var media = playing[w.no] && w.youtube
