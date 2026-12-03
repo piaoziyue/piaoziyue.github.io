@@ -8,8 +8,8 @@ export interface Portfolio {
 
 export const portfolioData: Portfolio[] = [
   {
-    // Artwork portfolio lives in public/artworks/ and is served at piaoziyue.github.io/artworks/
-    title: "Interactive Artworks",
+    // Creative work page lives in public/artworks/ and is served at piaoziyue.github.io/artworks/
+    title: "Creative Work",
     description: "",
     projectUrl: "/artworks/",
     imageUrl:
