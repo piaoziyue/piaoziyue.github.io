@@ -6,13 +6,13 @@ export function OrganizedEventEntry({ event }: { event: OrganizedEvent }) {
   return (
     <div className="flex flex-col sm:flex-row gap-6">
       {event.imageUrl && (
-        <div className="w-full sm:w-1/4 min-w-[160px] relative">
+        <div className="w-full sm:w-1/4 min-w-[200px] relative">
           <Image
             src={event.imageUrl}
             alt={event.title}
             width={200}
-            height={200}
-            className="rounded-lg"
+            height={250}
+            className="rounded-lg transition-all duration-300"
           />
         </div>
       )}
