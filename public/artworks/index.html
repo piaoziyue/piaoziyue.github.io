@@ -99,6 +99,9 @@ header.top {
 .top nav a:hover { color: var(--ink); }
 @media (min-width: 820px) { .top nav { display: flex; } }
 .controls { display: flex; align-items: center; gap: 10px; }
+.home-link { text-decoration: none; letter-spacing: 0.12em; color: var(--ink-2); padding: 6px 4px; white-space: nowrap; }
+.home-link:hover { color: var(--seal); }
+@media (min-width: 820px) { .home-link { margin-right: 8px; } }
 .langs { display: flex; border: 1px solid var(--rule-strong); border-radius: 999px; padding: 2px; }
 .langs button { font-family: var(--f-mono); font-size: 10px; padding: 3px 9px; border-radius: 999px; color: var(--ink-3); transition: color .2s, background .2s; }
 .langs button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
@@ -260,6 +263,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
       <a href="#about" data-i18n="nav_about">About</a>
     </nav>
     <div class="controls">
+      <a class="home-link mono" href="https://piaoziyue.github.io/" data-i18n="nav_home">← Home</a>
       <div class="langs" role="group" aria-label="Language">
         <button id="lang-en" data-lang="en" aria-pressed="true">EN</button>
         <button id="lang-fr" data-lang="fr" aria-pressed="false">FR</button>
@@ -363,6 +367,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
       </div>
     </div>
     <div class="foot-line mono">
+      <a class="home-link" href="https://piaoziyue.github.io/" data-i18n="foot_home" style="padding: 0">← Back to piaoziyue.github.io</a>
       <span data-i18n="foot_copy">© 2026 Ziyue Piao · Non-commercial</span>
     </div>
   </div>
@@ -460,7 +465,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
 
   var I18N = {
     en: {
-      nav_works: 'Works', nav_practice: 'Inspiration', nav_about: 'About', hero_sub: 'Artwork Portfolio',
+      nav_works: 'Works', nav_practice: 'Inspiration', nav_about: 'About', nav_home: '← Home', foot_home: '← Back to piaoziyue.github.io', hero_sub: 'Artwork Portfolio',
       meta_left: 'Art & Technology · Audio-Visual · Wearables',
       kicker: 'Art and technology for sound, image and the body.',
       lede: 'Audio-visual interactive works with wearables, drawing on Daoist thought, folk song, ritual and Chinese medicine.',
@@ -479,7 +484,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
       foot_right: 'Montréal · Art & Technology'
     },
     fr: {
-      nav_works: 'Œuvres', nav_practice: 'Inspirations', nav_about: 'À propos', hero_sub: 'Portfolio d’œuvres',
+      nav_works: 'Œuvres', nav_practice: 'Inspirations', nav_about: 'À propos', nav_home: '← Accueil', foot_home: '← Retour à piaoziyue.github.io', hero_sub: 'Portfolio d’œuvres',
       meta_left: 'Art & technologie · Audiovisuel · Dispositifs portés',
       kicker: 'Art et technologie pour le son, l’image et le corps.',
       lede: 'Œuvres audiovisuelles interactives avec capteurs portés, nourries de pensée taoïste, de chant populaire, de rituel et de médecine chinoise.',
@@ -498,7 +503,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
       foot_right: 'Montréal · Art & technologie'
     },
     zh: {
-      nav_works: '作品', nav_practice: '灵感', nav_about: '关于', hero_sub: '作品集',
+      nav_works: '作品', nav_practice: '灵感', nav_about: '关于', nav_home: '← 主页', foot_home: '← 返回 piaoziyue.github.io', hero_sub: '作品集',
       meta_left: '艺术与科技 · 视听 · 可穿戴',
       kicker: '关于声音、影像与身体的艺术与科技。',
       lede: '以可穿戴设备创作视听互动作品，取法道家、民歌、宗教仪式与中医。',
