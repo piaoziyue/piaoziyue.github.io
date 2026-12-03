@@ -31,6 +31,15 @@ export const publicationData: Publication[] = [
   // },
   {
     year: "2026",
+    conference: "arXiv preprint",
+    title: "Somatic Alignment: Scaffolding Non-Visible Inner Body Sensations in and beyond Vocal Pedagogy",
+    authors: "Ziyue Piao, Theodora Nestorova, Leon Lu, Isabelle Cossette, Marcelo M. Wanderley",
+    paperUrl: "https://arxiv.org/abs/2611.34133",
+    imageUrl: "/assets/img/pub-SomaticAlignment-preprint.png",
+    tldr: "From workshops with singing learners and voice teachers, we propose the Somatic Alignment Model (SAM) and three design dimensions, Modality, Agency and Temporality, for supporting bodily awareness and regulation through interaction design."
+  },
+  {
+    year: "2026",
     conference: "UbiComp/ISWC",
     title: "GummiSoma: Co-Designing a Carbon-Nanotube Strain-Sensing Garment for Respiratory Tracking in Vocal Performance",
     authors: "Ziyue Piao, Katsunori Suzuki, Naoto Kojima, Yohei Wada, Isabelle Corssette, Marcelo Wanderley, Akira Maezawa",
