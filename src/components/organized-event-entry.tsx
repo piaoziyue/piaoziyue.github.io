@@ -23,7 +23,7 @@ export function OrganizedEventEntry({ event }: { event: OrganizedEvent }) {
           <span className="not-italic text-zinc-400 dark:text-[#968E80]"> · {event.date}</span>
         </p>
         {(event.role || event.attendees) && (
-          <p className="text-sm text-zinc-600 dark:text-[#D3CCC0] mb-3">
+          <p className="text-sm text-zinc-400 dark:text-[#968E80] mb-3">
             {[event.role, event.attendees && `${event.attendees} attendees`].filter(Boolean).join(" · ")}
           </p>
         )}
