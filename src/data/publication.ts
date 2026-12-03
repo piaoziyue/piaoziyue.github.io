@@ -30,8 +30,8 @@ export const publicationData: Publication[] = [
   //   // imageUrl: "/images/publication-image.jpg"
   // },
   {
-    year: "2026",
-    conference: "arXiv preprint",
+    year: "", // shown as "Under Review" only; add the venue and year once accepted
+    conference: "Under Review",
     title: "Somatic Alignment: Scaffolding Non-Visible Inner Body Sensations in and beyond Vocal Pedagogy",
     authors: "Ziyue Piao, Theodora Nestorova, Leon Lu, Isabelle Cossette, Marcelo M. Wanderley",
     paperUrl: "https://arxiv.org/abs/2611.34133",
