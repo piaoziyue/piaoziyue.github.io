@@ -432,7 +432,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
       type: { en: 'Student film', fr: 'Film étudiant', zh: '学生电影' },
       role: { en: 'Music and sound-effects editing, green-screen keying (VFX)', fr: 'Montage musique et effets sonores, incrustation sur fond vert (VFX)', zh: '音乐与音效剪辑、绿幕抠像特效' },
       desc: { en: 'If time could be spent as currency, what would you trade?', fr: 'Si le temps servait de monnaie, que choisiriez-vous d’échanger ?', zh: '当时间可以作为货币，你会选择交易什么呢？' } },
-    { year: '2017', zh: '该睡觉了～', en: 'Time for Bed', url: 'https://www.bilibili.com/video/BV1yx411h7jW/',
+    { year: '2017', zh: '该睡觉了～', en: 'Time for Bed', url: 'https://www.bilibili.com/video/BV1yx411h7jW/', noLang: true,
       type: { en: '2D animated short', fr: 'Court métrage d’animation 2D', zh: '二维动画短片' },
       role: { en: 'Screenwriter, voice actor, music and sound editing, animation editing', fr: 'Scénario, voix, montage musique et son, montage de l’animation', zh: '编剧、配音、音乐与音效剪辑、动画剪辑' },
       desc: { en: 'A first short by a small group of beginner animators.', fr: 'Un premier court métrage réalisé par un petit groupe d’animateurs débutants.', zh: '动画初学者小组的第一部短片。' } },
@@ -574,7 +574,7 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
       return '<li class="early-item"><span class="yr">' + esc(w.year) + '</span>' +
         '<div class="body"><div class="head"><span class="ttl" lang="zh-CN">' + esc(w.zh) + '</span>' +
         (lang === 'zh' ? '' : '<span class="en">' + esc(w.en) + '</span>') + '</div>' +
-        '<span class="meta">' + esc(w.type[lang]) + ' · ' + esc(w.role[lang]) + ' · ' + esc(t.in_chinese) + '</span>' +
+        '<span class="meta">' + esc(w.type[lang]) + ' · ' + esc(w.role[lang]) + (w.noLang ? '' : ' · ' + esc(t.in_chinese)) + '</span>' +
         '<p class="desc">' + esc(w.desc[lang]) + '</p></div>' +
         '<a href="' + esc(w.url) + '" target="_blank" rel="noopener noreferrer">' + esc(t.watch_bili) + ' ↗</a></li>';
     }).join('');
