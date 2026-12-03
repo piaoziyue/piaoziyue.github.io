@@ -7,6 +7,14 @@ export interface Portfolio {
 }
 
 export const portfolioData: Portfolio[] = [
+  {
+    // Artwork portfolio lives in public/artworks/ and is served at piaoziyue.github.io/artworks/
+    title: "Interactive Artworks",
+    description: "",
+    projectUrl: "/artworks/",
+    imageUrl:
+      "/assets/img/portfolio/performance/per_dao.png",
+  },
   // Example entry
   {
     title: "Singing Rehearsal Recordings",
@@ -27,14 +35,6 @@ export const portfolioData: Portfolio[] = [
   //     "/assets/img/portfolio/performance/choir.png",
   //   // codeUrl: "https://github.com/username/project",
   // },
-  {
-    // Artwork portfolio lives in public/artworks/ and is served at piaoziyue.github.io/artworks/
-    title: "Artwork Portfolio",
-    description: "",
-    projectUrl: "/artworks/",
-    imageUrl:
-      "/assets/img/portfolio/performance/per_dao.png",
-  },
   {
     title: "Photography 📷 & Design 🧑‍🎨",
     description: "",
