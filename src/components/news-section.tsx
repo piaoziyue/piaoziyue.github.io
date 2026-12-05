@@ -10,7 +10,7 @@ interface NewsSectionProps {
   initialCount?: number;
 }
 
-export function NewsSection({ newsData, initialCount = 3 }: NewsSectionProps) {
+export function NewsSection({ newsData, initialCount = 5 }: NewsSectionProps) {
   const [isExpanded, setIsExpanded] = useState(false);
 
   if (!newsData || newsData.length === 0) {
@@ -21,8 +21,8 @@ export function NewsSection({ newsData, initialCount = 3 }: NewsSectionProps) {
 
   return (
     <section>
-      <h2 className="font-serif text-zinc-700 dark:text-[#B8B0A0] text-l mb-12 tracking-wide uppercase">News</h2>
-      <div className="space-y-12">
+      <h2 className="font-serif text-zinc-700 dark:text-[#B8B0A0] text-l mb-8 tracking-wide uppercase">News</h2>
+      <div className="space-y-3.5">
         {displayedNews.map((news, index) => (
           <div key={index}>
             <NewsEntry news={news} />
@@ -31,7 +31,7 @@ export function NewsSection({ newsData, initialCount = 3 }: NewsSectionProps) {
       </div>
 
       {newsData.length > initialCount && (
-        <div className="mt-8">
+        <div className="mt-5">
           <button
             type="button"
             onClick={() => setIsExpanded(!isExpanded)}
