@@ -8,6 +8,12 @@ export interface News {
 export const newsData: News[] = [
   // If you don't want to show news, just make the array empty.
   {
+    date: "December 2026",
+    title:
+      "\"SomaSoni: Co-Exploring Vocal Timbre with a Reinforcement Learning Co-Sensing Agent\", has been accepted as a poster and demo at the AAAI 2027 Creative AI for Live Interactive Performances (CLIP) workshop!",
+    link: "https://sites.google.com/view/clip27/home?authuser=0",
+  },
+  {
     date: "November 2026",
     title:
       "Honored to be selected as an EECS Rising Star! See you in Seattle at the University of Washington!",
