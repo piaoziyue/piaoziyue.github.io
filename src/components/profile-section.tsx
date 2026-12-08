@@ -149,7 +149,7 @@ export function ProfileSection({ aboutMe }: ProfileSectionProps) {
                 rel="noopener noreferrer"
               >
                 <Linkedin size={14} />
-                linkedin.com/in/{aboutMe.linkedinUsername}
+                {aboutMe.linkedinLabel ?? "LinkedIn"}
               </a>
             </>
           )}

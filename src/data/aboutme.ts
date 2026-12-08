@@ -11,6 +11,7 @@ export interface AboutMe {
   twitterUsername?: string;
   githubUsername?: string;
   linkedinUsername?: string;
+  linkedinLabel?: string; // text shown for the LinkedIn link; defaults to "LinkedIn"
   funDescription?: string; // Gets placed in the left sidebar
   secretDescription?: string; // Gets placed in the bottom
   altName?: string;
@@ -29,6 +30,7 @@ export const aboutMe: AboutMe = {
   googleScholarUrl: "https://scholar.google.com/citations?user=5ZCY2U8AAAAJ&hl",
   githubUsername: "piaoziyue",
   linkedinUsername: "ziyue-monica-piao-312924216",
+  linkedinLabel: "LinkedIn",
   // blogUrl: "https://",
   cvUrl: "/assets/Ziyue Piao_CV.pdf",
   // cvUrl: "https://mcgill-my.sharepoint.com/:b:/r/personal/ziyue_piao_mail_mcgill_ca/Documents/CVs%20%26%20certificates/Ziyue%20Piao_CV_20250121.pdf?csf=1&web=1&e=CHElmJ",
