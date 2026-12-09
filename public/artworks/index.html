@@ -202,12 +202,12 @@ section.band > .wrap { padding-block: 80px; }
 .threads { display: grid; grid-template-columns: 1fr; border-top: 1px solid var(--rule); }
 @media (min-width: 640px) { .threads { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1000px) { .threads { grid-template-columns: repeat(5, 1fr); border-top: 0; } }
-.thread { display: grid; grid-template-columns: auto 1fr; gap: 6px 20px; padding: 24px 0; border-bottom: 1px solid var(--rule); min-width: 0; }
+.thread { display: grid; grid-template-columns: auto 1fr; align-content: start; gap: 6px 20px; padding: 24px 0; border-bottom: 1px solid var(--rule); min-width: 0; }
 @media (min-width: 1000px) {
   .thread { grid-template-columns: 1fr; padding: 0 22px 8px; border-bottom: 0; border-left: 1px solid var(--rule); gap: 14px; }
   .thread:first-child { border-left: 0; padding-left: 0; }
 }
-.thread .char { grid-row: span 3; font-family: var(--f-zh); font-weight: 200; font-size: 64px; line-height: 1; color: var(--ink); transition: color .3s; }
+.thread .char { grid-row: span 3; display: block; height: 1em; font-family: var(--f-zh); font-weight: 200; font-size: 64px; line-height: 1; color: var(--ink); transition: color .3s; }
 @media (min-width: 1000px) { .thread .char { grid-row: auto; font-size: 88px; } }
 .thread:hover .char { color: var(--seal); }
 .thread .name { font-family: var(--f-display); font-size: 18px; font-weight: 400; line-height: 1.1; }
@@ -448,16 +448,16 @@ html[lang="zh-CN"] .quote .t span:first-child { font-family: var(--f-zh); font-s
   ];
 
   var THREADS = [
-    { c: '道', py: 'dào', name: { en: 'Way', fr: 'Voie', zh: '道法' },
-      d: { en: 'Emptiness, flow and return.', fr: 'Vide, flux et retour.', zh: '虚空、流动与复归。' } },
-    { c: '身', py: 'shēn', name: { en: 'Body', fr: 'Corps', zh: '身体' },
-      d: { en: 'Breath, gesture and pulse.', fr: 'Souffle, geste et pouls.', zh: '呼吸、姿态与脉搏。' } },
-    { c: '歌', py: 'gē', name: { en: 'Folk song', fr: 'Chant populaire', zh: '民歌' },
-      d: { en: 'Modes, voices and oral tradition.', fr: 'Modes, voix et tradition orale.', zh: '调式、嗓音与口传。' } },
-    { c: '祀', py: 'sì', name: { en: 'Rite', fr: 'Rite', zh: '宗教' },
-      d: { en: 'Gathering, attention and time.', fr: 'Rassemblement, attention et temps.', zh: '聚集、专注与时间。' } },
-    { c: '医', py: 'yī', name: { en: 'Medicine', fr: 'Médecine', zh: '中医' },
-      d: { en: 'Meridians, qi and pulse.', fr: 'Méridiens, qi et pouls.', zh: '经络、气与脉。' } }
+    { c: '道', py: 'dào', name: { en: 'Taoism', fr: 'Taoïsme', zh: '道法' },
+      d: { en: 'Emptiness, flow and the return to nature.', fr: 'Le vide, le flux et le retour à la nature.', zh: '虚空、流动与复归。' } },
+    { c: '身', py: 'shēn', name: { en: 'Embodiment', fr: 'Corporéité', zh: '身体' },
+      d: { en: 'Breath, gesture and heartbeat, sensed by wearables.', fr: 'Souffle, geste et battements du cœur, captés par des dispositifs portés.', zh: '呼吸、姿态与脉搏。' } },
+    { c: '歌', py: 'gē', name: { en: 'Folk Song', fr: 'Chant populaire', zh: '民歌' },
+      d: { en: 'Singing traditions from around the world, passed down by ear.', fr: 'Des traditions de chant du monde entier, transmises à l’oreille.', zh: '世界各地口耳相传的歌唱传统。' } },
+    { c: '祀', py: 'sì', name: { en: 'Ritual', fr: 'Rituel', zh: '宗教' },
+      d: { en: 'Religious ritual as a model for gathering, attention and time.', fr: 'Le rituel religieux comme modèle de rassemblement, d’attention et de temps.', zh: '聚集、专注与时间。' } },
+    { c: '医', py: 'yī', name: { en: 'Chinese Medicine', fr: 'Médecine chinoise', zh: '中医' },
+      d: { en: 'Qi, meridians and pulse reading as ways to listen to the body.', fr: 'Le qi, les méridiens et la prise du pouls pour écouter le corps.', zh: '经络、气与脉。' } }
   ];
 
   var I18N = {
