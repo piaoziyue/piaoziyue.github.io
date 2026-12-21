@@ -30,6 +30,14 @@ export const publicationData: Publication[] = [
   //   // imageUrl: "/images/publication-image.jpg"
   // },
   {
+    year: "2027",
+    conference: "CHI",
+    title: "ScapuLearn: Exploring Scapular Kinematics in Professional Pianists and Multimodal Feedback Strategies",
+    authors: "Kyungyeon Lee, Ziyue Piao, Masato Hirano, Sachiko Shiotani, Momoko Shioki, Yuki Ogasawara, Erwin Wu, Yichen Peng, Jun Nishida, Shinichi Furuya",
+    imageUrl: "/assets/img/pub-CHI27-ScapuLearn.jpg",
+    tldr: "We present ScapuLearn, a wearable sensing and multimodal coaching system that captures scapular kinematics during piano performance to guide proximal motor learning."
+  },
+  {
     year: "2026",
     conference: "arXiv preprint",
     title: "Somatic Alignment: Scaffolding Non-Visible Inner Body Sensations in and beyond Vocal Pedagogy",

@@ -12,6 +12,13 @@ export const newsData: News[] = [
     date: "2026 Dec",
     icon: "📄",
     title:
+      "ScapuLearn accepted to CHI 2027 after lots of hard work! Congrats to Kyungyeon and all co-authors!",
+    titleHtml: `<em>ScapuLearn</em> accepted to CHI 2027 after lots of hard work! Congrats to Kyungyeon and all co-authors!`,
+  },
+  {
+    date: "2026 Dec",
+    icon: "📄",
+    title:
       "SomaSoni accepted as a poster & demo at the AAAI 2027 CLIP workshop!",
     titleHtml: `<em>SomaSoni</em> accepted as a poster &amp; demo at the <a href="https://sites.google.com/view/clip27/home?authuser=0" target="_blank" rel="noopener noreferrer">AAAI 2027 CLIP workshop</a>!`,
     link: "https://sites.google.com/view/clip27/home?authuser=0",
