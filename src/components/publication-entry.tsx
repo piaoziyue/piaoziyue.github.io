@@ -7,9 +7,12 @@ const SELF_AUTHOR_REGEX = /(Ziyue(?:\s*\(Monica\))?\s+Piao\*?)/;
 function renderAuthors(authors: string) {
   return authors.split(SELF_AUTHOR_REGEX).map((part, index) =>
     index % 2 === 1 ? (
-      <strong key={index} className="font-bold text-zinc-900 dark:text-[#F5EFE6]">
+      <span
+        key={index}
+        className="text-zinc-800 dark:text-[#EDE6D8] underline decoration-zinc-400/70 dark:decoration-[#968E80]/60 underline-offset-[3px]"
+      >
         {part}
-      </strong>
+      </span>
     ) : (
       part
     )
