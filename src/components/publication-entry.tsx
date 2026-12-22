@@ -2,6 +2,20 @@ import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { Publication } from "@/data/publication";
 
+const SELF_AUTHOR_REGEX = /(Ziyue(?:\s*\(Monica\))?\s+Piao\*?)/;
+
+function renderAuthors(authors: string) {
+  return authors.split(SELF_AUTHOR_REGEX).map((part, index) =>
+    index % 2 === 1 ? (
+      <strong key={index} className="font-bold text-zinc-900 dark:text-[#F5EFE6]">
+        {part}
+      </strong>
+    ) : (
+      part
+    )
+  );
+}
+
 export function PublicationEntry({
   publication,
 }: {
@@ -35,7 +49,9 @@ export function PublicationEntry({
           )}
         </div>
         <h3 className="font-serif text-md mb-3 text-zinc-900 dark:text-[#F5EFE6]">{publication.title}</h3>
-        <p className="text-sm text-zinc-600 dark:text-[#D3CCC0] mb-4">{publication.authors}</p>
+        <p className="text-sm text-zinc-600 dark:text-[#D3CCC0] mb-4">
+          {renderAuthors(publication.authors)}
+        </p>
         <div className="flex flex-row gap-6">
           {publication.paperUrl && (
             <a
